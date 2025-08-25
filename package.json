@@ -1,0 +1,26 @@
+{
+  "name": "algorithms",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "build": "tsc && node dist/index.js",
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "tsx watch  index.ts"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mariollori/algorithm-list.git"
+  },
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/mariollori/algorithm-list/issues"
+  },
+  "homepage": "https://github.com/mariollori/algorithm-list#readme",
+  "description": "",
+  "devDependencies": {
+    "@types/node": "^24.3.0",
+    "tsx": "^4.20.5",
+    "typescript": "^5.9.2"
+  }
+}

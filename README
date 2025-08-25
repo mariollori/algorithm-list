@@ -1,0 +1,17 @@
+# Algoritmos
+
+Este proyecto contiene implementaciones de diversos algoritmos de orden y busqueda. El objetivo es aprender, practicar y comparar soluciones a problemas clásicos de algoritmos y estructuras de datos.
+
+## Estructura del proyecto
+
+- `src/` - Código fuente de los algoritmos.
+
+## Cómo contribuir
+
+1. Haz un fork del repositorio.
+2. Crea una rama para tu contribución.
+3. Realiza tus cambios y envía un pull request.
+
+## Licencia
+
+Este proyecto está bajo la licencia MIT.
